@@ -4,7 +4,7 @@ import * as THREE from "three";
 import pptxgen from "pptxgenjs";
 import "./style.css";
 
-const API = "/api";
+const API = const API = "https://biogenius-ai.onrender.com/api";
 const starterPrompts = ["Жасушаның құрылысын түсіндір", "Митоз бен мейоздың айырмашылығы", "Фотосинтез қалай жүреді?", "ДНҚ репликациясын мысалмен түсіндір"];
 
 function App() {
